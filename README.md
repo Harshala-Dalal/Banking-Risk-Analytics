@@ -107,11 +107,12 @@ A consolidated view of key banking metrics:
 
 ---
 
-## 📸 Screenshots
-![Home Dashboard](Screenshots/Page 1.png)
-![Loan Analysis](Screenshots/Page 2.png)
-![Deposit Analysis](Screenshots/Page 3.png)
-![Summary Dashboard](Screenshots/Page 4.png)
+## 📸 Dashboard Screenshots
+
+![Home Dashboard](Screenshots/Page%201.png)
+![Loan Analysis](Screenshots/Page%202.png)
+![Deposit Analysis](Screenshots/Page%203.png)
+![Summary Dashboard](Screenshots/Page%204.png)
 
 
 
